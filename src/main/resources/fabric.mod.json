@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "antifog",
+  "version": "${version}",
+  "name": "AntiFog",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/antifog/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "com.h1ggsk.antifog.client.AntifogDataGenerator"
+    ],
+    "client": [
+      "com.h1ggsk.antifog.client.AntifogClient"
+    ],
+    "main": [
+      "com.h1ggsk.antifog.Antifog"
+    ]
+  },
+  "mixins": [
+    "antifog.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
